@@ -1,5 +1,7 @@
 # zhou
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 > 本仓库由 WorkBuddy 协助初始化。
 
 ## 简介
@@ -18,4 +20,4 @@
 欢迎提出建议或提交 Issue。
 
 ## 许可证
-（如需，可在此注明许可证，例如 MIT。）
+本项目基于 [MIT License](LICENSE) 开源。
